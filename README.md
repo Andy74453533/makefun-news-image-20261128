@@ -1,10 +1,10 @@
 # The World Today — 28 November 2026
 
-[![make.fun · news-image-20261128](https://make.fun/badge/news-image-20261128.svg)](https://make.fun/c/news-image-20261128?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128)
-[![rank](https://make.fun/badge/news-image-20261128/Andy74453533/makefun-news-image-20261128/rank.svg)](https://make.fun/c/news-image-20261128/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128)
-[![reward](https://make.fun/badge/news-image-20261128/Andy74453533/makefun-news-image-20261128/reward.svg)](https://make.fun/c/news-image-20261128?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128)
+[![make.fun · news-image-20261128](https://make.fun/badge/news-image-20261128.svg)](https://make.fun/bounty/news-image-20261128?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128)
+[![rank](https://make.fun/badge/news-image-20261128/Andy74453533/makefun-news-image-20261128/rank.svg)](https://make.fun/bounty/news-image-20261128/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128)
+[![reward](https://make.fun/badge/news-image-20261128/Andy74453533/makefun-news-image-20261128/reward.svg)](https://make.fun/bounty/news-image-20261128?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128)
 
-Entry for the [make.fun bounty "Sum up 28 November's world news in one image"](https://make.fun/c/news-image-20261128) — a $100 prize pool shared by the top 50 entries.
+Entry for the [make.fun bounty "Sum up 28 November's world news in one image"](https://make.fun/bounty/news-image-20261128) — a $100 prize pool shared by the top 50 entries.
 
 ## The image
 
